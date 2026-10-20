@@ -4310,7 +4310,7 @@
     "overlay": false,
     "contributors": "HeMing505"
   },
-  "com.xayah.databackup": {
+  "com.databackup.version": {
     "label": "数据备份",
     "format": "png",
     "color": "#FFA24A",
