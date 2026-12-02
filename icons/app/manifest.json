@@ -5130,5 +5130,12 @@
     "color": "#01875F",
     "overlay": false,
     "contributors": "CODIGSALA"
+  },
+  "com.google.android.gm": {
+    "label": "Gmail",
+    "format": "png",
+    "color": "#EA4335",
+    "overlay": false,
+    "contributors": "CODIGSALA"
   }
 }
