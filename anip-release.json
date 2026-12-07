@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "tag": "860952d",
-  "timestamp": 1796626414775,
+  "timestamp": 1796627250357,
   "assetName": "anip-bundle-860952d.zip",
-  "downloadUrl": "anip-bundle-860952d.zip",
+  "downloadUrl": "https://cdn.jsdelivr.net/gh/CODIGSALA/dsh-anip-icons/dist/anip-bundle-860952d.zip",
   "size": 1159111,
   "sha256": "c10bbbf4fc3c8ff341287f4f9cd0868ee6f68ebcf1a745770baf4c2657947763"
 }
