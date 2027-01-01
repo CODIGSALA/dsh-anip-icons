@@ -5,7 +5,7 @@
 
 ## 内容
 
-- 共 **747** 张通知图标（45×66 px 画布、纯白前景 + 透明背景；图形**包围盒宽高比统一为 41:36**，与 DSH 同档；QQ 另按中间档 38×36，见「尺寸校准」）
+- 共 **748** 张通知图标（45×66 px 画布、纯白前景 + 透明背景；图形**包围盒宽高比统一为 41:36**，与 DSH 同档；QQ 另按中间档 38×36，见「尺寸校准」）
 - 全部放在 `icons/app/` 下，配 `icons/app/manifest.json`（包名 → 图标规则）
 
 > **为什么只有 `app/` 一棵树**：FlymeBarSizer 的 bundle 解析器只解包 `app/` 前缀
@@ -24,6 +24,8 @@ FlymeBarSizer 的渲染规则是「裁掉透明留白 → 等比 fit 到 18dp �
 另外所有图标四周统一保留 **≥1px** 安全边距（在放大/加粗之前先留边），**不会有任何像素被画布边缘切掉**。
 
 ## 变更记录
+
+- **新增「Telegram」`org.telegram.messenger`**（本轮新增）：取自本机 Telegram APK 的 launcher 图标（蓝圆+白纸飞机），按部件分档——白环/纸飞机 `1.00` / 蓝圆底 `0.66`；画布 45×66，可视形状 36×36，四周补 α=9 隐形边撑到 bbox **41×36**。共 747 → 748 张
 
 - **`anip-release.json` 的 `downloadUrl` 改为 jsDelivr 完整直链**（本次修复）：模块下载走 `HttpURLConnection`，经 gh-proxy 的 302 链 + CDN 缓存时容易拿到过期的清单或失效的旧资产名，表现为「更新失败：下载或校验未通过」。改成显式 `https://cdn.jsdelivr.net/gh/CODIGSALA/dsh-anip-icons/dist/anip-bundle-<tag>.zip` 后，`AnipRemoteSource.bundleUrl()` 会直接采用该地址、不再拼 base，链路只剩一跳 200。注意：更新完还要重启一次模块 App（`AnipIconLibrary.load()` 有进程内缓存），图标库数字才会从 0 变回 747。
 

@@ -5082,6 +5082,13 @@
     "overlay": false,
     "contributors": "月月"
   },
+  "org.telegram.messenger": {
+    "label": "Telegram",
+    "format": "png",
+    "color": "#229ED9",
+    "overlay": false,
+    "contributors": "CODIGSALA"
+  },
   "statusbar.lyric": {
     "label": "墨•状态栏歌词",
     "format": "png",
