@@ -25,7 +25,7 @@ FlymeBarSizer 的渲染规则是「裁掉透明留白 → 等比 fit 到 18dp �
 
 ## 变更记录
 
-- **新增「Telegram」`org.telegram.messenger`**（本轮新增）：取自本机 Telegram APK 的 launcher 图标（蓝圆+白纸飞机），按部件分档——白环/纸飞机 `1.00` / 蓝圆底 `0.66`；画布 45×66，可视形状 36×36，四周补 α=9 隐形边撑到 bbox **41×36**。共 747 → 748 张
+- **新增「Telegram」`org.telegram.messenger`**（本轮新增）：只取纸飞机主体（去掉圆底/白环），按折痕分两档——左翼 `1.00` / 右翼 `0.74`；画布 45×66，横向 43×35 按原比例出片。共 747 → 748 张
 
 - **`anip-release.json` 的 `downloadUrl` 改为 jsDelivr 完整直链**（本次修复）：模块下载走 `HttpURLConnection`，经 gh-proxy 的 302 链 + CDN 缓存时容易拿到过期的清单或失效的旧资产名，表现为「更新失败：下载或校验未通过」。改成显式 `https://cdn.jsdelivr.net/gh/CODIGSALA/dsh-anip-icons/dist/anip-bundle-<tag>.zip` 后，`AnipRemoteSource.bundleUrl()` 会直接采用该地址、不再拼 base，链路只剩一跳 200。注意：更新完还要重启一次模块 App（`AnipIconLibrary.load()` 有进程内缓存），图标库数字才会从 0 变回 747。
 
